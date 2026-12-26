@@ -34,7 +34,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'thali',
     color: '',
-    img: '/images/menu/puran-poli-thali.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/puran-poli-thali.jpg`,
     desc: 'Sweet flatbread with dal, rice and sides',
   },
   {
@@ -45,7 +45,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'bowl',
     color: '#d95d39',
-    img: '/images/menu/misal-pav.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/misal-pav.jpg`,
     desc: 'Spicy usal curry topped with farsan and pav',
   },
   {
@@ -56,7 +56,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'khichdi',
     color: '',
-    img: '/images/menu/sabudana-khichdi.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/sabudana-khichdi.jpg`,
     desc: 'Fluffy tapioca pearls with peanuts and chilli',
   },
   {
@@ -67,7 +67,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'vada',
     color: '',
-    img: '/images/menu/vada-pav.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/vada-pav.jpg`,
     desc: 'Crispy potato fritter in a soft bun with chutney',
   },
   {
@@ -78,7 +78,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'bowl',
     color: '#d94f2e',
-    img: '/images/menu/pav-bhaji.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/pav-bhaji.jpg`,
     desc: 'Buttered buns with spiced vegetable mash',
   },
   {
@@ -89,7 +89,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'wrap',
     color: '',
-    img: '/images/menu/paneer-frankie.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/paneer-frankie.jpg`,
     desc: 'Grilled paratha wrap with paneer filling',
   },
   {
@@ -100,7 +100,7 @@ export const menuData: MenuItem[] = [
     veg: false,
     art: 'pav',
     color: '#c98f2c',
-    img: '/images/menu/double-cheeseburger.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/double-cheeseburger.jpg`,
     desc: 'Juicy double patty burger with melted cheddar in a brioche bun',
   },
   {
@@ -111,7 +111,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'dosa',
     color: '',
-    img: '/images/menu/masala-dosa.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/masala-dosa.jpg`,
     desc: 'Crisp rice crepe with potato filling, sambar and chutney',
   },
   {
@@ -122,7 +122,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'vada',
     color: '',
-    img: '/images/menu/medu-vada.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/medu-vada.jpg`,
     desc: 'Lentil doughnuts served with sambar',
   },
   {
@@ -133,7 +133,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'pav',
     color: '#f7f1e3',
-    img: '/images/menu/idli-sambar.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/idli-sambar.jpg`,
     desc: 'Steamed rice cakes with hot sambar',
   },
   {
@@ -144,7 +144,7 @@ export const menuData: MenuItem[] = [
     veg: false,
     art: 'bowl',
     color: '#c9431f',
-    img: '/images/menu/butter-chicken.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/butter-chicken.jpg`,
     desc: 'Creamy tomato curry with tandoori chicken',
   },
   {
@@ -155,7 +155,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'naan',
     color: '',
-    img: '/images/menu/garlic-naan.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/garlic-naan.jpg`,
     desc: 'Freshly baked tandoori bread with garlic butter',
   },
   {
@@ -166,7 +166,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'paneer',
     color: '',
-    img: '/images/menu/paneer-butter-masala.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/paneer-butter-masala.jpg`,
     desc: 'Soft paneer cubes in a rich tomato-cashew gravy',
   },
   {
@@ -177,7 +177,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'pav',
     color: '#e8b567',
-    img: '/images/menu/bun-maska.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/bun-maska.jpg`,
     desc: 'Toasted buttery bun — the tea-time classic',
   },
   {
@@ -188,7 +188,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'croissant',
     color: '',
-    img: '/images/menu/croissant.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/croissant.jpg`,
     desc: 'Buttery, flaky French pastry, baked daily',
   },
   {
@@ -199,7 +199,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'cake',
     color: '#e8c48f',
-    img: '/images/menu/mawa-cake.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/mawa-cake.jpg`,
     desc: 'Dense milk cake with cardamom and nuts',
   },
   {
@@ -210,7 +210,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'cake',
     color: '#4a2c1c',
-    img: '/images/menu/brownie.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/brownie.jpg`,
     desc: 'Warm chocolate fudge brownie',
   },
   {
@@ -221,7 +221,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'cup',
     color: '#6f4a2a',
-    img: '/images/menu/filter-coffee.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/filter-coffee.jpg`,
     desc: 'Strong South Indian brew, served hot',
   },
   {
@@ -232,7 +232,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'chai',
     color: '',
-    img: '/images/menu/masala-chai.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/masala-chai.jpg`,
     desc: 'Spiced tea with ginger and cardamom',
   },
   {
@@ -243,7 +243,7 @@ export const menuData: MenuItem[] = [
     veg: true,
     art: 'cup',
     color: '#a9784c',
-    img: '/images/menu/cappuccino.jpg',
+    img: `${import.meta.env.BASE_URL}images/menu/cappuccino.jpg`,
     desc: 'Espresso with velvety steamed milk',
   },
 ];

@@ -107,7 +107,7 @@ export function Hero() {
 
             <div className="relative h-full w-full overflow-hidden rounded-[28px] border border-[#F8F5EE]/10 shadow-[0_36px_70px_rgba(0,0,0,0.5)]">
               <img
-                src="/images/hero/hero-burger.jpg"
+                src={`${import.meta.env.BASE_URL}images/hero/hero-burger.jpg`}
                 alt="Durva Claude Kitchen gourmet burger"
                 className="h-full w-full object-cover scale-[1.03]"
               />

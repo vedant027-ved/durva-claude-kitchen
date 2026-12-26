@@ -144,7 +144,7 @@ export function BurgerAssembly() {
         <div className="lg:col-span-8 w-full flex items-center justify-center">
           <div
             ref={stageRef}
-            className="relative h-[440px] w-full max-w-[440px] sm:h-[520px] sm:max-w-[500px] flex items-center justify-center"
+            className="relative h-[360px] w-full max-w-[360px] sm:h-[440px] sm:max-w-[420px] flex items-center justify-center"
           >
             {/* Studio rim glow */}
             <div
