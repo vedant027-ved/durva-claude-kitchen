@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.03em;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+  }
+}
+
+.container-editorial {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(20px, 4vw, 56px);
+  padding-right: clamp(20px, 4vw, 56px);
+}
+
+/* Subtle studio lighting backdrop for hero & dark editorial sections */
+.bg-culinary-studio {
+  background-color: var(--color-primary);
+  background-image:
+    radial-gradient(ellipse 70% 60% at 72% 45%, rgba(23, 59, 43, 0.92) 0%, rgba(16, 42, 32, 0.4) 55%, transparent 100%),
+    radial-gradient(circle at 20% 85%, rgba(233, 162, 59, 0.08) 0%, transparent 45%);
+}
+
+/* Subtle architectural grid lines for empty/visual staging containers */
+.stage-frame-pattern {
+  background-image:
+    linear-gradient(to right, rgba(248, 245, 238, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(248, 245, 238, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
